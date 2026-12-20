@@ -2,11 +2,10 @@
 
 Лендинг для тренера танцев (Краснодар). Vite, статика, без бэкенда.
 
-## Локально
+## Локальный запуск из корня репозитория
 
 ```bash
-cd /home/hjwwjh/code/olga-temir
-npm install
+npm ci
 npm run dev
 ```
 
@@ -28,7 +27,7 @@ npm run preview
 | Видео тренировок (вертикальные) | `public/videos/training-1.mp4` … `training-3.mp4` |
 | Сертификаты | `public/images/cert-1.jpg` … `cert-4.jpg` |
 
-После замены файлов обнови пути в [`src/content.js`](src/content.js) (сейчас стоят SVG-плейсхолдеры).
+После замены файлов обнови пути в [`src/content.js`](src/content.js).
 
 **MAX:** публичной ссылки по номеру нет. В `site.max` вставь свою `https://max.ru/u/...` из приложения (Профиль → Пригласить друзей).
 
